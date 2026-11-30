@@ -1,58 +1,81 @@
-# Olá! Eu sou Felipe Cassimiro 👋
+<!-- BANNER DO PERFIL -->
 
-### Bacharel em Ciência da Computação | Desenvolvedor de Software
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Felipe Cassimiro - Software Developer">
+</p>
 
-Bem-vindo ao meu perfil no GitHub!
+<p align="center">
+  <a href="README.md">🇺🇸 English</a> &nbsp;|&nbsp; 🇧🇷 Português
+</p>
 
-Sou bacharel em Ciência da Computação, interessado em desenvolvimento de software, programação e tecnologia.
+## 👨‍💻 Sobre Mim
 
-Este espaço funciona como meu portfólio profissional, onde documento minha trajetória de desenvolvimento, apresento projetos, experimento tecnologias e compartilho soluções construídas por meio de experiências práticas.
+Olá! Sou **Felipe Cassimiro**, bacharel em Ciência da Computação, interessado em desenvolvimento de software e tecnologia.
 
-**Idiomas:** [🇺🇸 English](README.md) | 🇧🇷 Português
+Este perfil do GitHub funciona como meu portfólio profissional, onde compartilho projetos, experimentos práticos e soluções desenvolvidas ao longo da minha jornada no desenvolvimento de software.
+
+Tenho particular interesse na criação de aplicações, resolução de problemas por meio da programação e aprimoramento contínuo das minhas habilidades técnicas.
+
+- 🎓 Bacharel em Ciência da Computação.
+- 💻 Foco em Desenvolvimento de Software.
+- 🚀 Desenvolvendo projetos pessoais e aplicações práticas.
+- 📚 Em constante evolução e aprendizado técnico.
 
 ---
 
-## 👨‍💻 Sobre mim
+## 🛠️ Tecnologias e Ferramentas
 
-- 🎓 Bacharel em Ciência da Computação.
-- 💻 Foco em Desenvolvimento de Software e resolução de problemas.
-- 🚀 Desenvolvendo projetos práticos e explorando novas tecnologias.
-- 📚 Em constante aprimoramento dos meus conhecimentos técnicos.
-- 🔍 Interessado na criação de soluções de software eficientes e bem estruturadas.
+Tecnologias e ferramentas com as quais trabalho atualmente:
 
-## 🛠️ Tecnologias e ferramentas
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode" alt="Python, Java, Git, GitHub e Visual Studio Code">
+</p>
 
-**Linguagens de programação**
-- Python
-- Java
-- SQL
+**Banco de Dados e Linguagens de Consulta**
 
-**Ferramentas e controle de versão**
-- Git
-- GitHub
-- Visual Studio Code
+![SQL](https://img.shields.io/badge/SQL-4B3F72?style=flat-square&logo=databricks&logoColor=white)
 
-## 🎯 Áreas de interesse
+---
 
-- Desenvolvimento de Software
-- Desenvolvimento de Aplicações
-- Algoritmos e Estruturas de Dados
-- Gerenciamento de Banco de Dados
-- Arquitetura de Software
+## 🎯 Áreas de Interesse
+
+- Desenvolvimento de Software.
+- Desenvolvimento de Aplicações.
+- Algoritmos e Estruturas de Dados.
+- Gerenciamento de Banco de Dados.
+- Resolução de Problemas.
+
+---
 
 ## 🚀 Projetos
 
-Uma coleção de projetos pessoais, experimentos e aplicações práticas desenvolvidas ao longo da minha trajetória profissional.
+Esta seção será destinada à apresentação de projetos selecionados, aplicações pessoais e soluções práticas desenvolvidas ao longo da minha jornada.
+
+Cada projeto apresentado contará com informações sobre sua finalidade, tecnologias utilizadas, principais funcionalidades e documentação.
 
 *Novos projetos serão adicionados conforme forem desenvolvidos e documentados.*
 
-## 📖 Foco atual
+---
 
-- Aprimoramento das práticas de desenvolvimento de software.
-- Desenvolvimento de aplicações práticas.
-- Exploração de arquitetura e design de software.
-- Desenvolvimento de habilidades técnicas e resolução de problemas.
+## 📖 Foco Atual
+
+- Desenvolvimento de aplicações de software.
+- Aprimoramento das habilidades de programação e resolução de problemas.
+- Exploração de práticas de arquitetura e desenvolvimento de software.
+- Construção de projetos que integrem conhecimento teórico e experiência prática.
 
 ---
 
-*Construindo, aprendendo e evoluindo através do código.*
+## 📫 Contato
+
+<p align="left">
+  <a href="https://github.com/Dking640">
+    <img src="https://img.shields.io/badge/GitHub-Dking640-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil no GitHub">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Construindo soluções, um projeto de cada vez.</i>
+</p>
