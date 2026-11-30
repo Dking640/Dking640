@@ -69,8 +69,6 @@ Each featured project will include its purpose, technologies, main features and 
 
 ## 📫 Contact
 
-## 📫 Contact
-
 <p align="left">
   <a href="https://github.com/Dking640">
     <img src="https://img.shields.io/badge/GitHub-Dking640-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
