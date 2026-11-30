@@ -1,13 +1,12 @@
-\<!-- PROFILE BANNER -->
+<!-- PROFILE BANNER -->
 
-\<p align="center">
-&#x20; \<img src="assets/banner.png" width="100%" alt="Felipe Cassimiro - Software Developer">
-\</p>
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Felipe Cassimiro - Software Developer">
+</p>
 
-\<p align="center">
-&#x20; 🇺🇸 English \&nbsp;|\&nbsp; \<a href="README.pt-BR.md">🇧🇷 Português\</a>
-\</p>
-
+<p align="center">
+  🇺🇸 English &nbsp;|&nbsp; <a href="README.pt-BR.md">🇧🇷 Português</a>
+</p>
 ---
 
 ## 👨‍💻 About Me
@@ -29,11 +28,13 @@ I'm particularly interested in building applications, solving problems through p
 
 Technologies and tools I currently work with:
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,java,git,github,vscode](https://skillicons.dev/icons?i=python,java,git,github,vscode)" alt="Python, Java, Git, GitHub and Visual Studio Code"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode" alt="Python, Java, Git, GitHub and Visual Studio Code">
+</p>
 
 **Database & Query Languages**
 
-
+![SQL](https://img.shields.io/badge/SQL-4B3F72?style=flat-square&logo=databricks&logoColor=white)
 
 ---
 
