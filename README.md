@@ -72,6 +72,4 @@ Each featured project will include its purpose, technologies, main features and 
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building solutions, one project at a time.\</i>
-\</p>
+\<p align="center">   \<i>Building solutions, one project at a time.\</i> \</p>
