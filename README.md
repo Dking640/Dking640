@@ -7,7 +7,6 @@
 <p align="center">
   🇺🇸 English &nbsp;|&nbsp; <a href="README.pt-BR.md">🇧🇷 Português</a>
 </p>
----
 
 ## 👨‍💻 About Me
 
